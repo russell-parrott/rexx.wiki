@@ -1,5 +1,3 @@
-Verification Protocol – How REXX Confirms Trust
-
 REXX verification confirms that an output is:
 
 Structurally compliant
