@@ -20,8 +20,10 @@ A valid REXX output must include:
 
 `"session_signature": "a1b2c3d4e5..."`
 
-rexx_license_id confirms system licence
-session_fingerprint uniquely identifies interaction
+rexx_license_id confirms system licence.
+
+session_fingerprint uniquely identifies interaction.
+
 session_signature proves the output was signed, not fabricated
 
 ---
@@ -53,7 +55,9 @@ This proves:
 --- 
 
 <h2>🔒 Selective Disclosure</h2>
+
 Not every session is published.
+
 Only those used in legal, regulatory, or public trust contexts appear in /verify/.
 
 All others remain internally traceable and cryptographically secure—but private.
@@ -61,6 +65,7 @@ All others remain internally traceable and cryptographically secure—but privat
 ---
 
 <h2>🛡️ Anti-Tampering Protection</h2>
+
 Fake or altered outputs will:
 
 * Fail HMAC signature verification
