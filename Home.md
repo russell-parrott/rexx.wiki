@@ -12,19 +12,23 @@ This wiki exists to:
 
 * Support integration without dilution
 
+---
+
 📌 Start Here
 
-Signal Types
+* Signal Types
 
-Licensing Rules
+* Licensing Rules
 
-Verification Protocol
+* Verification Protocol
 
-The REXX Test
+* The REXX Test
 
-Known Breach Patterns
+* Known Breach Patterns
 
-Integrating REXX
+* Integrating REXX
+
+---
 
 For full doctrine and downloadable PDFs, see:
 
