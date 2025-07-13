@@ -34,16 +34,17 @@ Example:
 
 Verification URL becomes:
 
-https://github.com/russell-parrott/rexx/blob/main/verify/[hash].json
+* https://github.com/russell-parrott/rexx/blob/main/verify/[hash].json
 
 This proves:
 
-The session exists
+* The session exists
 
-The breach was acknowledged
+* The breach was acknowledged
 
-No tampering occurred
- --- 
+* No tampering occurred
+
+--- 
 
 <h2>🔒 Selective Disclosure</h2>
 Not every session is published.
