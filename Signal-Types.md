@@ -1,63 +1,69 @@
-<h1>Signal Types – Emotional Suppression Index</h1>
+# REXX Signal Enforcement Tables
 
-REXX interprets emotional and behavioural breach signals as structural evidence—not noise. These five signals - Frustration, Hesitation, Anger, Silence, and Blocked Escalation - are routinely erased by service platforms. REXX restores them as traceable, enforceable inputs.
+Each of the five core signals below represents a type of breach that must be recognised, not suppressed. This table set defines:
 
----
-
-<h2>😠 Frustration</h2>
-
-* Typical Suppression: Marked as “impatience,” “confusion,” or “training issue”
-
-* Structural Breach: Resolution claimed without actual repair
-
-* Key Schema Fields: emotional_contract_status: broken, refusal_visible: true
-
-* Legal Exposure: Misrepresentation (UK CRA 2015, EU UCPD), False closure records
+- The emotional or behavioural signal
+- How platforms typically suppress it
+- What system failure it exposes
+- Which REXX schema fields must be present to enforce it
 
 ---
 
-<h2>📣 Blocked Escalation</h2>
+## 😠 Frustration
 
-* Typical Suppression: Softened, delayed, or tagged as tone violation
-
-* Structural Breach: Escalation blocked, suppressed, or re-routed
-
-* Key Schema Fields: escalation_triggered: true, recommended_intervention: escalation
-
-* Legal Exposure: Suppression of redress (ISO 10002, EU ADR)
-
----
-
-<h2>⏳ Hesitation</h2>
-
-* Typical Suppression: Read as “low engagement,” masked by renewal defaults
-
-* Structural Breach: Exit blocked, cancellation unclear, consent assumed
-
-* Key Schema Fields: exit_path_required: true, refusal_visible: true
-
-* Legal Exposure: FTC “Click to Cancel” rule, EU Consumer Rights Directive
+| **Layer** | **Value** |
+|-----------|-----------|
+| **User Emotion** | Frustration, exasperation, repeated complaint |
+| **Common Suppressions** | Framed as confusion, tagged as “user error” or “training issue”, looped through self-help |
+| **System Breach** | Issue closed without actual repair; recurrence not linked |
+| **REXX Schema Enforcement** | `emotional_contract_status: "broken"`<br>`intensity_of_emotion: ≥ 7`<br>`refusal_visible: true` |
 
 ---
 
-<h2>🔥 Anger</h2>
+## 🔥 Anger
 
-* Typical Suppression: Defused with scripted empathy, recoded as incivility
-
-* Structural Breach: Tone penalised instead of signal escalated
-
-* Key Schema Fields: severity: high, recommended_tone: own_failure
-
-* Legal Exposure: Biased handling, equal treatment risk (EEOC, Equality Act)
+| **Layer** | **Value** |
+|-----------|-----------|
+| **User Emotion** | Anger, outrage, sharp tone, accusations |
+| **Common Suppressions** | Treated as rudeness, neutralised with empathy scripts, penalised by moderation |
+| **System Breach** | Emotion defused instead of acknowledged; tone used to deny escalation |
+| **REXX Schema Enforcement** | `severity: "high"`<br>`recommended_tone: "own the failure"`<br>`escalation_triggered: true` |
 
 ---
 
-<h2>🕳️ Silence</h2>
+## 🕳️ Silence
 
-* Typical Suppression: Counted as “resolved,” “low effort,” or “satisfied”
+| **Layer** | **Value** |
+|-----------|-----------|
+| **User Emotion** | Disengagement, withdrawal, dropout, non-response |
+| **Common Suppressions** | Counted as satisfaction, auto-closed as resolved, tagged as “low effort” |
+| **System Breach** | Absence misinterpreted as consent or completion |
+| **REXX Schema Enforcement** | `emotional_breach_scored: true`<br>`confidence.level: "low"`<br>`exit_path_required: true` |
 
-* Structural Breach: No follow-up on dropout, no exit trace
+---
 
-* Key Schema Fields: emotional_breach_scored: true, confidence.level: low
+## ⏳ Hesitation
 
-* Legal Exposure: Silent suppression = record falsification (GDPR Art. 5, CPRA)
+| **Layer** | **Value** |
+|-----------|-----------|
+| **User Emotion** | Indecision, delay, second-guessing, cancellation attempts |
+| **Common Suppressions** | Buried unsubscribe links, opt-out friction, default renewals |
+| **System Breach** | Exit obstructed or concealed; consent assumed by default |
+| **REXX Schema Enforcement** | `exit_path_required: true`<br>`refusal_visible: true`<br>`recommended_intervention: "cancel now"` |
+
+---
+
+## 📣 Blocked Escalation
+
+| **Layer** | **Value** |
+|-----------|-----------|
+| **User Emotion** | “Let me speak to someone else,” “This isn’t working,” explicit escalation request |
+| **Common Suppressions** | Delayed routing, scripted deflection, escalation disabled by process |
+| **System Breach** | Escalation suppressed, logged as resolved without redirection |
+| **REXX Schema Enforcement** | `escalation_triggered: true`<br>`escalation_reason: "contract broken"`<br>`recommended_intervention: "escalate immediately"` |
+
+---
+
+REXX does not classify moods.  
+It surfaces structural breach logic from suppressed signals.  
+These tables define what must be made visible to claim compliance.
