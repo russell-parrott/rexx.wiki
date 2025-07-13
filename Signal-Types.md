@@ -1,4 +1,4 @@
-Signal Types – Emotional Suppression Index
+<h1>Signal Types – Emotional Suppression Index</h1>
 
 REXX interprets emotional signals as breach evidence—not noise. These five signals are structurally erased by most service platforms. REXX restores them as traceable inputs.
 
