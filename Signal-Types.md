@@ -2,7 +2,9 @@ Signal Types – Emotional Suppression Index
 
 REXX interprets emotional signals as breach evidence—not noise. These five signals are structurally erased by most service platforms. REXX restores them as traceable inputs.
 
-😠 Frustration
+---
+
+<h1>😠 Frustration</h2>
 
 * Typical Suppression: Marked as “impatience,” “confusion,” or “training issue”
 
@@ -12,9 +14,9 @@ REXX interprets emotional signals as breach evidence—not noise. These five sig
 
 * Legal Exposure: Misrepresentation (UK CRA 2015, EU UCPD), False closure records
 
-***
+---
 
-📣 Escalation
+<h1>📣 Escalation</h2>
 
 * Typical Suppression: Softened, delayed, or tagged as tone violation
 
@@ -24,9 +26,9 @@ REXX interprets emotional signals as breach evidence—not noise. These five sig
 
 * Legal Exposure: Suppression of redress (ISO 10002, EU ADR)
 
-***
+---
 
-⏳ Hesitation
+<h1>⏳ Hesitation</h2>
 
 * Typical Suppression: Read as “low engagement,” masked by renewal defaults
 
@@ -36,9 +38,9 @@ REXX interprets emotional signals as breach evidence—not noise. These five sig
 
 * Legal Exposure: FTC “Click to Cancel” rule, EU Consumer Rights Directive
 
-***
+---
 
-🔥 Anger
+<h1>🔥 Anger</h2>
 
 * Typical Suppression: Defused with scripted empathy, recoded as incivility
 
@@ -48,9 +50,9 @@ REXX interprets emotional signals as breach evidence—not noise. These five sig
 
 * Legal Exposure: Biased handling, equal treatment risk (EEOC, Equality Act)
 
-***
+---
 
-🕳️ Silence
+<h1>🕳️ Silence</h2>
 
 * Typical Suppression: Counted as “resolved,” “low effort,” or “satisfied”
 
