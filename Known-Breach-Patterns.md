@@ -36,10 +36,6 @@ They reflect <strong data-start="318" data-end="347">repeatable platform logic</
 <p data-start="723" data-end="752">Default logic rewards silence</p>
 </li>
 </ul>
-<p data-start="754" data-end="769"><strong data-start="754" data-end="767">Citation:</strong></p>
-<ul data-start="770" data-end="867">
-<li data-start="770" data-end="867">
-<p data-start="772" data-end="867"><a data-start="772" data-end="867" rel="noopener" target="_new" class="cursor-pointer">The Problem – Zendesk Breach PDF</a></p>
 </li>
 </ul>
 <hr data-start="869" data-end="872">
