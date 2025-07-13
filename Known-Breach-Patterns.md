@@ -1,8 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><h2 data-start="33" data-end="62"><code data-start="39" data-end="62">Known Breach Patterns</code></h2>
-<p data-start="64" data-end="127"><strong data-start="64" data-end="74">Title:</strong> Known Breach Patterns – Structural Platform Failures</p>
-<hr data-start="129" data-end="132">
+<!--StartFragment--><h1>Known Breach Patterns – Structural Platform Failures</h1>
 <p data-start="134" data-end="266">REXX does not critique platforms.<br data-start="167" data-end="170">
 It exposes <strong data-start="181" data-end="208">patterns of suppression</strong> embedded in systems built to optimise closure over truth.</p>
 <p data-start="268" data-end="422">These examples are not edge cases.<br data-start="302" data-end="305">
