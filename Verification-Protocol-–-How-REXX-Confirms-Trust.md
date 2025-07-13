@@ -1,4 +1,4 @@
-<h1>REXX verification confirms that an output is:</h1>
+REXX verification confirms that an output is:
 
 * Structurally compliant
 
@@ -14,7 +14,9 @@
 A valid REXX output must include:
 
 `"rexx_license_id": "ORG-XXXX",`
+
 `"session_fingerprint": "ABC1-DEF2-GHI3",`
+
 `"session_signature": "a1b2c3d4e5..."`
 
 rexx_license_id confirms system licence
