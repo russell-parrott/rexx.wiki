@@ -57,11 +57,11 @@ All others remain internally traceable and cryptographically secure—but privat
 <h2>🛡️ Anti-Tampering Protection</h2>
 Fake or altered outputs will:
 
-Fail HMAC signature verification
+* Fail HMAC signature verification
 
-Return license_valid: false
+* Return license_valid: false
 
-Lack verifiable fingerprint match
+* Lack verifiable fingerprint match
 
 ---
 
