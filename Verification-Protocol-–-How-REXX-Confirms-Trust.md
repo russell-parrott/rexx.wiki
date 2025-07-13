@@ -1,12 +1,12 @@
 <h1>REXX verification confirms that an output is:</h1>
 
-Structurally compliant
+* Structurally compliant
 
-Cryptographically signed
+* Cryptographically signed
 
-Licence-bound
+* Licence-bound
 
-Traceable without ambiguity
+* Traceable without ambiguity
 
 ---
 
@@ -66,4 +66,4 @@ Lack verifiable fingerprint match
 ---
 
 📄 For Full Policy See:
-[VERIFICATION_POLICY.md](https://github.com/russell-parrott/rexx/blob/main/VERIFICATION_POLICY.md)
+* [VERIFICATION_POLICY.md](https://github.com/russell-parrott/rexx/blob/main/VERIFICATION_POLICY.md)
