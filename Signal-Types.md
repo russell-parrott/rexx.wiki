@@ -4,7 +4,7 @@ REXX interprets emotional signals as breach evidence—not noise. These five sig
 
 ---
 
-<h1>😠 Frustration</h2>
+<h2>😠 Frustration</h2>
 
 * Typical Suppression: Marked as “impatience,” “confusion,” or “training issue”
 
@@ -16,7 +16,7 @@ REXX interprets emotional signals as breach evidence—not noise. These five sig
 
 ---
 
-<h1>📣 Escalation</h2>
+<h2>📣 Escalation</h2>
 
 * Typical Suppression: Softened, delayed, or tagged as tone violation
 
@@ -28,7 +28,7 @@ REXX interprets emotional signals as breach evidence—not noise. These five sig
 
 ---
 
-<h1>⏳ Hesitation</h2>
+<h2>⏳ Hesitation</h2>
 
 * Typical Suppression: Read as “low engagement,” masked by renewal defaults
 
@@ -40,7 +40,7 @@ REXX interprets emotional signals as breach evidence—not noise. These five sig
 
 ---
 
-<h1>🔥 Anger</h2>
+<h2>🔥 Anger</h2>
 
 * Typical Suppression: Defused with scripted empathy, recoded as incivility
 
@@ -52,7 +52,7 @@ REXX interprets emotional signals as breach evidence—not noise. These five sig
 
 ---
 
-<h1>🕳️ Silence</h2>
+<h2>🕳️ Silence</h2>
 
 * Typical Suppression: Counted as “resolved,” “low effort,” or “satisfied”
 
