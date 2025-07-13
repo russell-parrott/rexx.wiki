@@ -1,6 +1,6 @@
 <h1>Signal Types – Emotional Suppression Index</h1>
 
-REXX interprets emotional signals as breach evidence—not noise. These five signals are structurally erased by most service platforms. REXX restores them as traceable inputs.
+REXX interprets emotional and behavioural breach signals as structural evidence—not noise. These five signals - Frustration, Hesitation, Anger, Silence, and Blocked Escalation - are routinely erased by service platforms. REXX restores them as traceable, enforceable inputs.
 
 ---
 
@@ -16,7 +16,7 @@ REXX interprets emotional signals as breach evidence—not noise. These five sig
 
 ---
 
-<h2>📣 Escalation</h2>
+<h2>📣 Blocked Escalation</h2>
 
 * Typical Suppression: Softened, delayed, or tagged as tone violation
 
