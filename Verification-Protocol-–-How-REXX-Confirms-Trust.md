@@ -11,6 +11,7 @@ REXX verification confirms that an output is:
 ---
 
 <h2>🧪 What Makes an Output “Verifiable”</h2>
+
 A valid REXX output must include:
 
 `"rexx_license_id": "ORG-XXXX",`
@@ -26,12 +27,15 @@ session_signature proves the output was signed, not fabricated
 ---
 
 <h2>🔗 Public Verification</h2>
+
 Licensed outputs may be published (hashed) in the /verify/ folder.
+
 Each session is stored as a .json file named using SHA-256:
 
 Example:
 
-`C7X9-W8G4-TR2L → 2484975c81eb84... (SHA-256)  `
+`C7X9-W8G4-TR2L → 2484975c81eb84... (SHA-256) `
+
 `Stored at: /verify/2484975c81eb84....json`
 
 Verification URL becomes:
