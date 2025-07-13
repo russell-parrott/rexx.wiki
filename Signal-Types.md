@@ -6,17 +6,6 @@ REXX interprets emotional and behavioural breach signals as structural evidence�
 
 <h2>😠 Frustration</h2>
 
-Often rerouted as:
-
-* Confusion
-
-* Impatience
-
-* “Unclear expectations”
-
-* “Training issue”
-
-
 * Typical Suppression: Marked as “impatience,” “confusion,” or “training issue”
 
 * Structural Breach: Resolution claimed without actual repair
