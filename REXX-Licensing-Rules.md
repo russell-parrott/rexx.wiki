@@ -1,66 +1,81 @@
-REXX Licensing Rules
+<h1>REXX Licensing Rules</h1>
 
 REXX is not a free tool. It is a structural enforcement protocol.
+
 The code is open. The schema is published.
+
 But only licensed systems may claim compliance.
 
-🧾 Free Tier
+---
+
+<h2>🧾 Free Tier</h2>
+
 Can:
 
-Run all logic
+* Run all logic
 
-Generate schema-valid outputs
+* Generate schema-valid outputs
 
-Use for internal audits
+* Use for internal audits
 
 Cannot:
 
-Use REXX seal
+* Use REXX seal
 
-Output verifiable fingerprints
+* Output verifiable fingerprints
 
-Claim legal, regulatory, or public-facing trust
+* Claim legal, regulatory, or public-facing trust
 
 Structural Warning:
+
 All free outputs are tagged:
 
-json
-Copy
-Edit
-"license_valid": false
-✅ Licensed Tier
+`"license_valid": false`
+
+---
+
+<h2>✅ Licensed Tier</h2>
+
 Can:
 
-Attach REXX Compliance Seal
+* Attach REXX Compliance Seal
 
-Output cryptographically signed session_signature
+* Output cryptographically signed session_signature
 
-Use in formal trust claims (e.g., GDPR, FTC, UK Consumer Duty)
+* Use in formal trust claims (e.g., GDPR, FTC, UK Consumer Duty)
 
-Access audit templates and breach response logic
+* Access audit templates and breach response logic
 
 Requirement:
+
 Output must contain:
 
-json
-Copy
-Edit
-"license_valid": true,
-"rexx_license_id": "...",
-"session_signature": "..."
-🏢 Enterprise Tier
+`"license_valid": true,`
+
+`"rexx_license_id": "...",`
+
+`"session_signature": "..."`
+
+--- 
+
+<h2>🏢 Enterprise Tier</h2>
+
 All Licensed Tier rights, plus:
 
-Custom schema extensions
+* Custom schema extensions
 
-SIEM/SOC feed integration
+* SIEM/SOC feed integration
 
-Branded licence ID
+* Branded licence ID
 
-Private verification endpoints
+* Private verification endpoints
 
-🔐 Core Principle
+---
+
+<h2>🔐 Core Principle</h2>
+
 No licence = no proof.
 
 Anyone may use the schema.
+
 Only licensed systems may prove trust.
