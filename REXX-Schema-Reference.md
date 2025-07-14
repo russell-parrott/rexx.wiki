@@ -47,21 +47,6 @@ This is not a compliance theatre checklist. Every field listed here is operation
 
 ---
 
-## ❌ Removed from v1.0 Live Schema
-
-The following have been deprecated or moved to experimental use:
-
-- `rexx_license_id`
-- `session_fingerprint`
-- `session_signature`
-- `compliance_vector`
-- `tone_inferred_bridge_reply`
-- `summary`
-
-These fields may still be used in enterprise/governance forks, but they are **not required** for base REXX operation. If escalation is ignored, breach is already proven.
-
----
-
 ## 🧾 Interpretation Logic (Internal)
 
 > Models must respect the output format. No hallucinated fields. No soft tone injection.
