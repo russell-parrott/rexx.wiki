@@ -1,64 +1,67 @@
-This Wiki defines the operational structure, verification logic, and enforcement architecture of REXX — the emotional compliance layer.
+# Home
 
-It is not documentation. It is not onboarding. It is not a help centre.
+This wiki defines the operational structure of **REXX v1.0** – the emotional compliance layer.
+
+It is not a help centre. It is not documentation. It is not a tutorial.
 
 This wiki exists to:
 
-* Trace the schema logic behind REXX outputs
-
-* Document enforcement boundaries and licensing conditions
-
-* Expose how trust is proven, not simulated
-
-* Support integration without dilution
+- Make emotional breach visible in operational systems
+- Show how trust is structurally confirmed (or suppressed)
+- Define what counts as a valid REXX signal
+- Prevent simulation and soft adoption
 
 ---
 
-## 📘 Core Doctrine
+## 📘 Core Definitions
 
-- [Signal Types](https://github.com/russell-parrott/rexx/wiki/Signal-Types)  
-  → What each core breach signal represents  
+**Signal Types**  
+→ What REXX flags: breach, escalation, refusal, breakdown
 
-- [Signal Enforcement Tables](https://github.com/russell-parrott/rexx/wiki/REXX-Signal-Enforcement-Tables)  
-  → Per-signal breakdown: emotion, suppression, schema enforcement  
+**REXX Output Fields**  
+→ What each field means and how to act on it
 
-- [REXX Schema Reference](https://github.com/russell-parrott/rexx/wiki/REXX-Schema-Reference)  
-  → Full list of all expected keys, formats, and output conditions
-
----
-
-## 🔐 Enforcement Architecture
-
-- [REXX Licensing Rules](https://github.com/russell-parrott/rexx/wiki/REXX-Licensing-Rules)  
-  → Who may claim compliance, and under what constraints  
-
-- [Verification Protocol – How REXX Confirms Trust](https://github.com/russell-parrott/rexx/wiki/Verification-Protocol-%E2%80%93-How-REXX-Confirms-Trust)  
-  → Fingerprinting, public logs, and tamper-proof enforcement  
-
-- [REXX is not an API wrapper](https://github.com/russell-parrott/rexx/wiki/REXX-is-not-an-API-wrapper)  
-  → Input format, output boundaries, forbidden behaviours
+**Minimal JSON Schema**  
+→ The exact fields required for a valid output
 
 ---
 
-## 🧪 Diagnostic Tools
+## 🔐 Enforcement Boundaries
 
-- [The REXX Test – 12 Question Diagnostic](https://github.com/russell-parrott/rexx/wiki/The-REXX-Test-%E2%80%93-12-Question-Diagnostic)  
-  → 12-question audit of emotional suppression and legal risk  
+**REXX Is Not an API Wrapper**  
+→ You can run it through an LLM, but the schema rules apply — no improvisation, no empathy generation
 
-- [Known Breach Patterns](https://github.com/russell-parrott/rexx/wiki/Known-Breach-Patterns)  
-  → Real-world suppression logic by platform
+**Verification Logic**  
+→ What makes a signal valid? What breaks audit integrity?
 
----
-
-## 🔗 External Access
-
-- [Main GitHub Repository](https://github.com/russell-parrott/rexx)  
-- [GitHub Pages Portal](https://russell-parrott.github.io/rexx/)  
-  → Test tools, PDFs, and live assets
+**Compliance & Misuse**  
+→ You may use REXX freely. You may not dilute or relabel its breach logic.
 
 ---
 
-> This Wiki is not descriptive. It is enforceable.  
-> If a system outputs these fields, it can be verified.  
-> If it does not, it is not REXX — and cannot claim trust.
+## 🧪 Usage + Real Signals
 
+**The 12 Suppression Questions**  
+→ Optional test: does your system suppress emotional signal?
+
+**Known Breach Patterns**  
+→ What suppression looks like in real platforms (e.g. forced loops, closed tickets on broken trust)
+
+**Test Inputs**  
+→ Sample customer messages and what REXX sees
+
+---
+
+## 🔗 Access
+
+**Main GitHub Repository**  
+[https://github.com/russell-parrott/rexx](https://github.com/russell-parrott/rexx)
+
+**Live Output Examples + JSON Validator**  
+(coming soon)
+
+---
+
+**This wiki is not decorative.**
+If your system returns a valid REXX signal, it is traceable.
+If it does not, it is not REXX—and cannot claim breach detection.
